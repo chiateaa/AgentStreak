@@ -1,0 +1,19 @@
+{
+  "name": "AgentStreak — SILVER",
+  "description": "Silver AgentStreak badge — streak of 7 to 29 days. Soulbound daily check-in badge for Binance Agent ID holders. Free to mint (gas only). Non-transferable.",
+  "image": "assets/silver.svg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "SILVER"
+    },
+    {
+      "trait_type": "Project",
+      "value": "AgentStreak"
+    },
+    {
+      "trait_type": "Transferable",
+      "value": "No — soulbound"
+    }
+  ]
+}

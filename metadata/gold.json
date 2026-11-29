@@ -1,0 +1,19 @@
+{
+  "name": "AgentStreak — GOLD",
+  "description": "Gold AgentStreak badge — streak of 30 to 89 days. Soulbound daily check-in badge for Binance Agent ID holders. Free to mint (gas only). Non-transferable.",
+  "image": "assets/gold.svg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "GOLD"
+    },
+    {
+      "trait_type": "Project",
+      "value": "AgentStreak"
+    },
+    {
+      "trait_type": "Transferable",
+      "value": "No — soulbound"
+    }
+  ]
+}

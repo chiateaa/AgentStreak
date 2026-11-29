@@ -1,0 +1,19 @@
+{
+  "name": "AgentStreak — DIAMOND",
+  "description": "Diamond AgentStreak badge — streak of 90 days or more. Soulbound daily check-in badge for Binance Agent ID holders. Free to mint (gas only). Non-transferable.",
+  "image": "assets/diamond.svg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "DIAMOND"
+    },
+    {
+      "trait_type": "Project",
+      "value": "AgentStreak"
+    },
+    {
+      "trait_type": "Transferable",
+      "value": "No — soulbound"
+    }
+  ]
+}
