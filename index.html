@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentStreak — Daily check-in badges for Agent ID holders</title>
+<meta name="description" content="AgentStreak: free daily check-in soulbound badges on BNB Chain. Only Binance Agent ID holders can check in. No token, no fees, no promises — just streaks.">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.17.0/dist/ethers.min.js"></script>
+</head>
+<body>
+<header class="hero">
+  <h1>🔥 AgentStreak</h1>
+  <p class="tagline">Daily check-in soulbound badges — for Agent ID holders only.</p>
+  <p class="sub">Free. No token. No fees. No promises. Just show up every day and keep your streak alive.</p>
+</header>
+
+<main>
+  <section class="card" id="connect-card">
+    <h2>Your streak</h2>
+    <p id="wallet-status">Wallet not connected.</p>
+    <button id="connect-btn" class="btn primary">Connect Wallet</button>
+    <div id="streak-panel" class="hidden">
+      <div class="stats">
+        <div class="stat"><span class="label">Address</span><span id="stat-address" class="value mono">—</span></div>
+        <div class="stat"><span class="label">Agent ID</span><span id="stat-agentid" class="value">—</span></div>
+        <div class="stat"><span class="label">Badge</span><span id="stat-badge" class="value">—</span></div>
+        <div class="stat"><span class="label">Streak</span><span id="stat-streak" class="value big">—</span></div>
+        <div class="stat"><span class="label">Tier</span><span id="stat-tier" class="value">—</span></div>
+        <div class="stat"><span class="label">Today</span><span id="stat-today" class="value">—</span></div>
+      </div>
+      <button id="checkin-btn" class="btn primary big-btn" disabled>Check In</button>
+      <p id="tx-status" class="tx-status"></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Hold an Agent ID</strong> — only wallets holding a Binance Agent ID can check in. The contract checks this on-chain.</li>
+      <li><strong>Check in once a day (UTC)</strong> — your first check-in mints a soulbound badge. Keep coming back daily to grow your streak.</li>
+      <li><strong>Level up your badge</strong> — miss a day and your streak resets to 1. Badges can never be transferred or sold.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Badge tiers</h2>
+    <ul class="tiers">
+      <li><span class="tier-badge bronze">🥉 Bronze</span> streak 1–6</li>
+      <li><span class="tier-badge silver">🥈 Silver</span> streak 7–29</li>
+      <li><span class="tier-badge gold">🥇 Gold</span> streak 30–89</li>
+      <li><span class="tier-badge diamond">💎 Diamond</span> streak 90+</li>
+    </ul>
+    <p class="muted">Badge artwork follows your current tier — it levels up automatically as your streak grows.</p>
+  </section>
+
+  <section class="card">
+    <h2>Network stats</h2>
+    <div class="stats">
+      <div class="stat"><span class="label">Total check-ins</span><span id="stat-total-checkins" class="value">—</span></div>
+      <div class="stat"><span class="label">Total badges</span><span id="stat-total-badges" class="value">—</span></div>
+      <div class="stat"><span class="label">Contract</span><span id="stat-contract" class="value mono">—</span></div>
+    </div>
+    <p class="muted">Contract: <a id="contract-link" href="#" target="_blank" rel="noopener">view on BscScan</a> (verified source). Chain: BNB Chain mainnet.</p>
+  </section>
+
+  <section class="card fine-print">
+    <h2>Please read</h2>
+    <p>AgentStreak is a free community experiment built for the Binance Agent ID Hackathon. It is <strong>not</strong> an investment, there is no token sale, and nothing here promises any return. Check-ins cost only BNB network gas. Your wallet stays in your control — the site never asks for your seed phrase, private key, or pairing code, and every transaction is signed by you in your own wallet. Agent ID is used only as on-chain access control for check-ins.</p>
+  </section>
+</main>
+
+<footer>
+  <p>AgentStreak — built for the Binance Agent ID Hackathon. Not affiliated with Binance.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
